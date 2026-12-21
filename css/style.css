@@ -292,6 +292,7 @@ h1, h2, h3 {
 
 .prose h2 { font-size: 1.5rem; margin-top: 1.8em; }
 .prose h2:first-child { margin-top: 0; }
+.prose .section-intro { margin-top: 2.7rem; } /* same gap as above an h2 */
 .prose p, .prose ul { margin: 0 0 1em; }
 .prose ul { padding-left: 1.2em; }
 .prose li { margin-bottom: 0.3em; }
