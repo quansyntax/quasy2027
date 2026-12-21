@@ -216,6 +216,7 @@ h1, h2, h3 {
 
 /* ---------- Content sections ---------- */
 .section { padding: 56px 0; }
+.section.flush-top { padding-top: 12px; } /* directly under a page header */
 .section h2 { font-size: 1.75rem; }
 
 .welcome .wrap {
