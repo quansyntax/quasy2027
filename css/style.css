@@ -216,7 +216,6 @@ h1, h2, h3 {
 
 /* ---------- Content sections ---------- */
 .section { padding: 56px 0; }
-.section.flush-top { padding-top: 12px; } /* directly under a page header */
 .section h2 { font-size: 1.75rem; }
 
 .welcome .wrap {
@@ -291,7 +290,6 @@ h1, h2, h3 {
 .page-head h1 { font-size: 2.4rem; margin-bottom: 10px; }
 .page-head .lead { color: var(--muted); max-width: 40em; margin: 0; }
 
-.prose { max-width: 46em; }
 .prose h2 { font-size: 1.5rem; margin-top: 1.8em; }
 .prose h2:first-child { margin-top: 0; }
 .prose p, .prose ul { margin: 0 0 1em; }
